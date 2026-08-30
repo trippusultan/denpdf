@@ -1,0 +1,21 @@
+.env
+backend/.venv
+backend/**/__pycache__/
+.pytest_cache/
+data/
+web/.next/
+web/node_modules/
+*.pyc
+.DS_Store
+/tmp/
+
+# Build artifacts (too large for git; ship via zip/USB instead)
+node_modules/
+dist/
+build/
+node-portable/
+.vercel/
+node-win-x64.zip
+pg.sandbox_old/
+
+.grok/preview.log

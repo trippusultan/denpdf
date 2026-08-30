@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "denPDF",
+      "hasCanvas": false,
+      "bodyTextLen": 176,
+      "bodyTextHash": "796cc19dff08e07ee842901e12a4d0392e39d262fe586e94ed65d8eb3a08d394",
+      "bodyTextPrefix": "den PDF Combine Add Your files Tap a file to open it. 3 files me",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "denPDF",
+      "hasCanvas": false,
+      "bodyTextLen": 168,
+      "bodyTextHash": "0efb3279c4ed0d0f13b79bb0bf192c458ad31d490af8cb2645cdbe98778912df",
+      "bodyTextPrefix": "den PDF Combine Add Your files Tap a file to open it. merged.pdf",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [
+    "BRAND NOTE: no custom public/og.jpg — the platform will serve the og.grok.me placeholder. Custom cards are the default for games of every kind (DOM board/word games included), whimsical apps, creative tools, and brand-forward pages — only plain utilities (converters, CRUD trackers, admin dashboards) keep the placeholder. If this app is not a plain utility, finish the brand-asset pass per /workspace/.grok/skills/og/SKILL.md."
+  ],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

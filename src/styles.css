@@ -1,0 +1,100 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-background: #f3efe6;
+  --color-foreground: #1b1814;
+  --color-card: #fbf8f1;
+  --color-card-foreground: #1b1814;
+  --color-muted: #e8e1d4;
+  --color-muted-foreground: #6f675c;
+  --color-primary: #35556a;
+  --color-primary-foreground: #f7f4ee;
+  --color-secondary: #e7e0d3;
+  --color-secondary-foreground: #1b1814;
+  --color-border: #d6cdbf;
+  --color-ring: #35556a;
+  --color-ink: #1b1814;
+  --color-paper: #f7f4ee;
+  --color-danger: #8f2d2d;
+  --color-danger-foreground: #f7f4ee;
+  --color-warn: #8a5a2b;
+  --color-good: #2d5a45;
+  --font-sans: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  --font-display: "Fraunces", "Times New Roman", serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --shadow-border: 0 0 0 1px rgba(27, 24, 20, 0.06), 0 1px 2px -1px rgba(27, 24, 20, 0.06),
+    0 2px 8px rgba(27, 24, 20, 0.04);
+  --shadow-border-hover: 0 0 0 1px rgba(27, 24, 20, 0.1), 0 8px 24px rgba(27, 24, 20, 0.08);
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --motion-quick: 150ms;
+  --motion-fast: 250ms;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  body {
+    background: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+    font-family: var(--font-display);
+  }
+  p {
+    text-wrap: pretty;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@layer utilities {
+  .desk {
+    background-color: var(--color-background);
+    background-image: linear-gradient(to right, rgba(27, 24, 20, 0.035) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(27, 24, 20, 0.035) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+
+  .paper-preview {
+    outline: 1px solid rgba(27, 24, 20, 0.1);
+    outline-offset: -1px;
+  }
+
+  .preview-sheet {
+    max-height: 62vh;
+  }
+
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .safe-bottom {
+    padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+  }
+}
