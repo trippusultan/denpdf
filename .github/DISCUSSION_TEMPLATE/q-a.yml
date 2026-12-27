@@ -1,0 +1,34 @@
+body:
+- type: markdown
+  attributes:
+    value: '**This question is public.** Keep real documents, passwords, signatures and identifying filenames
+      off GitHub.'
+- type: dropdown
+  id: topic
+  attributes:
+    label: Which job are you working on?
+    options:
+    - Rotate or reorder pages
+    - Split or extract pages
+    - Combine files
+    - Compress a PDF
+    - Stamp a document
+    - Start the app or find output
+    - Something else
+  validations:
+    required: true
+- type: input
+  id: setup
+  attributes:
+    label: Setup and document type
+    placeholder: Windows desktop, 12-page scanned PDF
+  validations:
+    required: true
+- type: textarea
+  id: question
+  attributes:
+    label: What should the output look like?
+    placeholder: I selected pages 2–4 of a 12-page scan. I expected a three-page file. Where can I find the
+      result?
+  validations:
+    required: true

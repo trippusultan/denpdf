@@ -133,6 +133,10 @@ Originals cannot be edited in place. Signatures do not verify passports. The led
 
 ---
 
+## Questions at the desk
+
+[Ask about a PDF job](https://github.com/trippusultan/denpdf/discussions/new?category=q-a). Include the tool, page count and the page range you chose. If you need to show the result, recreate it with blank pages numbered by hand. Keep the original on your computer.
+
 ## Proving the press
 
 ```bash
